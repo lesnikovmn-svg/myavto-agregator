@@ -316,7 +316,7 @@ document.getElementById('mainSearch').addEventListener('keydown', e => {
 // (EUR_RATE = CBR_RATES.EUR бросал ReferenceError, TDZ на EUR_RATE).
 // update_site.py теперь ищет с переводом строки перед "const", но
 // всё равно не переписывай следующую строку буквально нигде выше неё.
-const CBR_RATES = {"_date": "01.12.2026", "USD": 82.3692, "EUR": 90.2519, "CNY": 12.3651, "KRW": 0.061419};
+const CBR_RATES = {"_date": "02.12.2026", "USD": 83.0415, "EUR": 90.4654, "CNY": 12.4195, "KRW": 0.062264};
 
 const EUR_RATE = CBR_RATES.EUR; // курс EUR нужен формуле пошлины отдельно от остальных валют
 
